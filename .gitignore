@@ -1,0 +1,31 @@
+# Build e saída
+build/
+.gradle/
+run/
+out/
+*.jar
+*.class
+
+# Binários fora deste pacote de preparação (inventariados em inventario.csv)
+*.png
+*.ogg
+*.wav
+*.gif
+*.zip
+*.mrpack
+
+# IDE / sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Segredos — nunca versionar
+.env
+*.env
+credentials*
+*secret*
+*.pem
+*.key
+id_rsa*
