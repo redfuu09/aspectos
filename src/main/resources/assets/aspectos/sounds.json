@@ -1,0 +1,9 @@
+{
+  "electric_jump": {
+    "sounds": [
+      {
+        "name": "aspectos:electric_jump"
+      }
+    ]
+  }
+}

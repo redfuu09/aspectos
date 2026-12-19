@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "aspectos:flame_aspect",
+    "aspectos:electric_aspect",
+    "aspectos:ice_aspect",
+    "aspectos:blood_aspect",
+    "aspectos:poison_aspect"
+  ]
+}
